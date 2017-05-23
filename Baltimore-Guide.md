@@ -75,16 +75,16 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * Brewer’s Cask
 
 #### Unique Places
-* Fell’s Point - neighborhood on the water, full of local bars + shops. East of the inner harbor.
-* Hampden - in North bmore, many bars, restaurants, shops to check out. Don’t miss the giant pink flamingo.
-* American Visionary Art Museum - Museum of outsider art. Make sure to check out the Kinetic Sculptures in the barn. Gift shop is also excellent. 
-* Pierce’s Park - small park in harbor east with permanently installed playable instruments.
-* Federal Hill Park + Neighborhood - neighborhood just south of the harbor, full of local bars + restaurants.
-* Druid Hill Park - large park in North Bmore; large walking path around a small lake, many carved ‘green men’, beautiful 19th century conservatory
-* Conservatory at Druid Hill Park - built in 1888, large ornate greenhouse with beautiful exotic plants.
-* Washington Monument - the original. In the middle of lovely parks, just north of downtown. Near the Walters, the Mt Vernon Market, and lots of other great food and drink options.
-* Shot Tower
-* Greenmount Cemetery - Very old cemetery, has lots of beautiful sculptural grave markers, John Wilkes Booth is buried here.
+* [Fell’s Point](http://www.fellspointmainstreet.org/) - neighborhood on the water, full of local bars + shops. East of the inner harbor.
+* [Hampden](http://baltimore.org/neighborhoods-maps-transportation/hampden) - in North bmore, many bars, restaurants, shops to check out. Don’t miss the giant pink flamingo.
+* [American Visionary Art Museum](http://www.avam.org/) - Museum of outsider art. Make sure to check out the Kinetic Sculptures in the barn. Gift shop is also excellent. 
+* [Pierce’s Park](http://baltimorewaterfront.com/pierces-park/) - small park in harbor east with permanently installed playable instruments.
+* Federal Hill [Park](http://bcrp.baltimorecity.gov/parks/federal-hill) + [Neighborhood](http://baltimore.org/neighborhoods-maps-transportation/federal-hill) - neighborhood just south of the harbor, full of local bars + restaurants.
+* [Druid Hill Park](http://www.druidhillpark.org/) - large park in North Bmore; large walking path around a small lake, many carved ‘green men’, beautiful 19th century conservatory
+* [Conservatory at Druid Hill Park](http://www.rawlingsconservatory.org/) - built in 1888, large ornate greenhouse with beautiful exotic plants.
+* [Washington Monument](https://en.wikipedia.org/wiki/Washington_Monument_(Baltimore)) - the original. In the middle of lovely parks, just north of downtown. Near the Walters, the Mt Vernon Market, and lots of other great food and drink options.
+* [Shot Tower](https://www.nps.gov/nr/travel/baltimore/b29.htm)
+* [Greenmount Cemetery](http://greenmountcemetery.com/) - Very old cemetery, has lots of beautiful sculptural grave markers, John Wilkes Booth is buried here.
 * Poe House
 * Poe Grave
 
