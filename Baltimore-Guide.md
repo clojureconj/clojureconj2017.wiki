@@ -2,14 +2,14 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 
 #### Food & Drinks
 * Red Star in fells
-* Mt Vernon Marketplace
-* Cross Street Market
-* Lexington Market
+* Mt Vernon Marketplace - Modern restaurants-only style market. Great diversity of options.
+* Cross Street Market - Classic Bmore market
+* Lexington Market - Classic Bmore market; get the crab cakes from Faidley's
 * Sugarvale
-* Clavel
+* Clavel - Tacos, tapas, fancy drinks. Off the beaten path. Get the queso, it comes in a tiny cast iron pan and the crispy cheese at the end is amazing.
 * One Eyed Mikes
-* Brewer’s Art
-* Owl Bar
+* Brewer’s Art - brewpub in Mt Vernon. Excellent fries.
+* Owl Bar - food + drinks in an iconic bar at the Belvedere, a historic Beaux Arts style building in Mt Vernon
 * Colette
 * Fogo de Chao
 
@@ -17,47 +17,47 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * The Gathering Food Truck (maybe)
 
 #### Breakfast
-* Miss Shirley’s
+* Miss Shirley’s - well loved Bmore breakfast option. May want to reserve or get there early.
 * Spoons
-* Golden West
+* Golden West - Western style food, staffed almost entirely by Baltimore artists and musicians. Their breakfast burritos are excellent.
 
 #### Lunch
-* Byblos
-* RHouse
+* Byblos - informal mediterranean
+* RHouse - Modern restaurant-only market. Many great options, also has a bar, ice cream shop.
 * Zella’s Pizzeria
-* [Trinacria](http://www.trinacriabaltimore.com)
-* [HarborQue](http://harborque.com)
-* David & Dad’s
+* [Trinacria](http://www.trinacriabaltimore.com) - Amazing italian deli + grocery.
+* [HarborQue](http://harborque.com) - Fantastic BBQ. Their sweet tea is perhaps the best in all of Baltimore.
+* David & Dad’s - Breakfast + lunch, cafe, good local food.
 
 #### Dinner
-* [Lebanese Taverna](http://www.lebanesetaverna.com/)
-* [Abbey Burger](http://www.abbeyburgerbistro.com/)
-* [Little Havana](http://www.littlehavanas.com/)
-* [Helmand](http://www.helmand.com/)
-* [Akbar Restaurant](http://www.akbar-restaurant.com/)
-* [Lumbini Restaurant](http://lumbinirestaurant.com/)
+* [Lebanese Taverna](http://www.lebanesetaverna.com/) - Good place for a nice dinner. Lebanese food.
+* [Abbey Burger](http://www.abbeyburgerbistro.com/) - Build your own burger, one of the best burgers in town.
+* [Little Havana](http://www.littlehavanas.com/) - Cuban food, chill place to hang on the water.
+* [Helmand](http://www.helmand.com/) - Good place for a nice dinner. Afghani food.
+* [Akbar Restaurant](http://www.akbar-restaurant.com/) Indian
+* [Lumbini Restaurant](http://lumbinirestaurant.com/) Indian
 * [Nam Kang - Korean, open super duper late](https://www.yelp.com/biz/nam-kang-baltimore)
 * [Mi Comalito - Casual El Salvadoran](https://www.yelp.com/biz/mi-comalito-baltimore)
 
 #### Vegan & Vegetarian
 * Red Emma’s - communist bookstore + coffeeshop. Vegan + vegetarian options abound.
-* Charmington
+* Charmington's - cafe
 * Grind House
 * On The Hill Cafe
 * Park Cafe
-* Terra Cafe
+* Terra Cafe - soul food, many vegetarian options
 * Land of Kush - vegetarian soul food.
 * Sweet 27 - offers gluten-free food, many vegetarian options. Indian fusion.
 
 #### Pizza
 * HomeSlyce
-* Pauli Gees
+* Pauli Gees - recently opened, has beautiful huge ovens imported directly from italy. In Hampden.
 * Patro’s
 * Brick Oven Pizza - by the slice, cooked in a brick oven.
-* Joe Squared
+* Joe Squared - Good fancy pizza, also does good salads and risotto.
 
 #### Kosher
-* Attmans
+* Attmans - excellent deli downtown.
 
 #### Drinks
 * Pratt Street Ale House
