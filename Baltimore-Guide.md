@@ -121,8 +121,8 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * [BMI](http://www.thebmi.org/)
 * [B&O Railroad Museum](http://www.borail.org/)
 * [AVAM](http://avam.org/)
-* [Walters](https://thewalters.org/)
-* [Baltimore Museum of Art](https://artbma.org/)
+* [Walters](https://thewalters.org/) - Art Museum in Mt Vernon. Free. Cool stuff they have: Medieval armor, Egyptian artifacts.
+* [Baltimore Museum of Art](https://artbma.org/) - Art Museum in North Bmore. Free. Has a pretty great modern art collection, outdoor sculpture garden.
 * [Streetcar Museum](http://www.baltimorestreetcar.org/)
 * [Reginald F Lewis Museum of African American History and Culture](http://www.lewismuseum.org/)
 * Baltimore Museum of Industry
@@ -131,14 +131,14 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * Smaller local theater companies: The Annex, Single Carrot Theater, Psychic Readings, Black Cherry Puppet Theater
 * Historic movie theaters: the Senator, the Charles, the Parkway
 * Enoch Pratt Library Main Branch
-* Atomic Bookstore
-* Great Blacks in Wax
+* Atomic Bookstore - Excellent book and comics store. John Waters receives fan mail here. In Hampden.
+* Great Blacks in Wax - A pretty weird experience, from what I've heard.
 * [Dentistry Museum](http://www.dental.umaryland.edu/museum/index.html/)
 * [Tattoo Museum](http://www.dental.umaryland.edu/museum/index.html/)
 
 #### Getting around Baltimore
-* Charm city circulator
-* Light rail
+* Charm city circulator - is free
+* Light rail - is pretty cheap and good if you're going north/south. Great way to get to the harbor from the airport.
 * Metro
 * Bus
 * Lyft
