@@ -1,17 +1,16 @@
-Help your fellow attendees find awesome ways to eat, drink and be merry while visiting Baltmore for [Clojure/conj](www.clojure-conj.org)!
+Help your fellow attendees find awesome ways to eat, drink and be merry while visiting Baltimore for [Clojure/conj](www.clojure-conj.org)!
 
 #### Food & Drinks
-* Red Star in fells
-* Mt Vernon Marketplace - Modern restaurants-only style market. Great diversity of options.
-* Cross Street Market - Classic Bmore market
-* Lexington Market - Classic Bmore market; get the crab cakes from Faidley's
-* Sugarvale
-* Clavel - Tacos, tapas, fancy drinks. Off the beaten path. Get the queso, it comes in a tiny cast iron pan and the crispy cheese at the end is amazing.
-* One Eyed Mikes
-* Brewer’s Art - brewpub in Mt Vernon. Excellent fries.
-* Owl Bar - food + drinks in an iconic bar at the Belvedere, a historic Beaux Arts style building in Mt Vernon
-* Colette
-* Fogo de Chao
+* [Red Star](http://www.redstarbar.us/menu.php)
+* [Mt Vernon Marketplace](http://mtvernonmarketplace.com/) - Modern restaurants-only style market. Great diversity of options.
+* [Cross Street Market](http://www.southbaltimore.com/shop/crossmkt.html) - Classic Bmore market
+* [Lexington Market](http://lexingtonmarket.com/) - Classic Bmore market; get the crab cakes from Faidley's
+* [Clavel](http://www.barclavel.com/) - Tacos, tapas, fancy drinks. Off the beaten path. Get the queso, it comes in a tiny cast iron pan and the crispy cheese at the end is amazing.
+* [One Eyed Mikes](http://www.oneeyedmikes.com/)
+* [Brewer’s Art](http://www.thebrewersart.com/#!/page_home) - brewpub in Mt Vernon. Excellent fries.
+* [Owl Bar](http://www.theowlbar.com/) - food + drinks in an iconic bar at the Belvedere, a historic Beaux Arts style building in Mt Vernon
+* [Colette](http://www.colettebaltimore.com/)
+* [Fogo de Chao](https://fogodechao.com/location/baltimore)
 
 #### Food Trucks
 * The Gathering Food Truck (maybe)
@@ -71,6 +70,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * Mount Royal Tavern
 * Bookmakers
 * Alewife
+* [Sugarvale](http://sugarvalebmore.com/)
 * Brewer’s Art
 * Brewer’s Cask
 
