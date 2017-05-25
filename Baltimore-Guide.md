@@ -59,20 +59,20 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * Attmans - excellent deli downtown.
 
 #### Drinks
-* Pratt Street Ale House
+* [Pratt Street Ale House](http://www.prattstreetalehouse.com/)
 * Bertha’s
-* WC Harlan
-* Rye
+* [WC Harlan](https://www.facebook.com/wcharlan/) - Cocktail Bar with a focus on atmosphere and classic drinks.
+* [Rye](http://ryebaltimore.com/) - Fantastic cocktail bar right by the wharf in Fell's Point.
 * Wharf Rat
-* The Dizz
-* The Depot
-* Club Charles
-* Mount Royal Tavern
-* Bookmakers
-* Alewife
+* [The Dizz](http://thedizzbaltimore.com/)
+* [Club Charles](http://clubcharles.us/)
+* [Mount Royal Tavern](https://www.facebook.com/pages/Mount-Royal-Tavern/111625172206664) - Old school dive bar with a famous recreation of the Sistine Chapel ceiling.
+* [Bookmakers](http://bookmakersbaltimore.com/) - Cocktail Bar in Federal Hill. Massive whiskey selection.
+* [Alewife](http://www.alewifebmore.com/)
 * [Sugarvale](http://sugarvalebmore.com/)
 * Brewer’s Art
 * Brewer’s Cask
+* [De Kleine Duivel](https://twitter.com/dekleineduivel?lang=en) - Authentic Belgian Beer Hall
 
 #### Unique Places
 * [Fell’s Point](http://www.fellspointmainstreet.org/) - neighborhood on the water, full of local bars + shops. East of the inner harbor.
@@ -100,7 +100,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * Red Emma’s
 
 #### Music
-* Bertha’s
+* [Bertha’s](https://www.berthas.com/)
 * Cat’s eye
 * Ottobar
 * Windup space
