@@ -113,7 +113,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * EMP Collective
 
 #### Sights and Things to Do
-* National Aquarium
+* [National Aquarium](https://aqua.org/) - hot tip, half price tickets on [Fridays after Five pm](https://aqua.org/visit/baltimore/calendar/half-price-friday-nights)
 * Meyerhoff
 * Lyric
 * [Hippodrome](http://www.france-merrickpac.com/index.php/)
