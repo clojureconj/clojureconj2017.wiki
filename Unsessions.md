@@ -2,7 +2,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * When: Thursday, October 12, 7:30-10:30 pm (1-hour slots)
 * Where: Baltimore Hilton
-* Equipment: Projectors and screens will be available in all but the last room
+* Equipment: Projectors and screens will be available 
 
 ---
 
