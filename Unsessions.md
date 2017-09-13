@@ -19,4 +19,4 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * **Hosted by:** Zach Tellman
 * **Description:** A free-form discussion of the ideas covered in the recent talk *[On Abstraction](https://www.youtube.com/watch?v=x9pxbnFC4aQ)*, or any other topics in *[Elements of Clojure](http://elementsofclojure.com/)*.  
-* **Interest:** Devin Walters, Shaun Lebron
+* **Interest:** Devin Walters, Shaun Lebron, Chris McFarlen
