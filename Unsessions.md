@@ -25,4 +25,4 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * **Hosted by:** Jim Duey
 * **Description:** An introduction to Toccata, a Clojure-inspired language that compiles to C. *[(github repo)](https://github.com/Toccata-Lang/toccata)*. 
-* **Interest:** 
+* **Interest:** Zach Tellman
