@@ -32,4 +32,4 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * **Hosted by:** Eric Normand
 * **Description:** Join us to answer the question: *How can we get Clojure projects approved at work?*
-* **Interest:** 
+* **Interest:** Burin Choomnuan
