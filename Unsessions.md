@@ -39,3 +39,10 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * **Hosted by:** Renzo Borgatti
 * **Description:** I'd like to show you my expanding collection of surprising Clojure snippets. They range from unbelievable to jaw-dropping and always offer a chance to learn something new. They come in part from writing a [book](https://www.manning.com/books/clojure-standard-library) on the standard library and daily job. It's going to be fun and even if you are a seasoned veteran, I promise you'll be disturbed.
 * **Interest:** Nicola Mometto, Egg Syntax, Amar Mehta
+
+### Statistics, Machine Learning and all things Data Science
+
+* **Hosted by:** Michael Lindon
+* **Description:** Before R, XLisp-Stat was in the running to become the lingua-france of computational statistics. I personlly know many who really preferred Xlisp-stat, but reluctantly switched to R as the R community grew. What can be learned from the history of Xlisp-stat? See ["On abandoning xlisp-stat"](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjbnOW0vMPWAhUFJCYKHW7dA6EQFggoMAA&url=https%3A%2F%2Fwww.jstatsoft.org%2Farticle%2Fview%2Fv013i07%2Fv13i07.pdf&usg=AFQjCNHGNyw4fdaH_k2YIn-EJ8uGXCWAng), also
+[lisp-stat to java to R](https://www.jstatsoft.org/index.php/jss/article/view/v013i04/v13i04.pdf) and [Back to the Future: Lisp as a base for statistical computing](file:///home/michael/Downloads/9783790820836-c2.pdf). How can we avoid making the same mistakes with Clojure for statistical computing? This unsession should be a discussion of the state of Statistics/Machine-Learning/Data-Science within Clojure. What should be done in order for the statistics ∩ clojure community to grow, and what features do we miss from other languages? This is unsession is hopefully a chance for those in the intersection of clojure and statistics to network, discuss collaborations and organize efforts.
+* **Interest:** 
