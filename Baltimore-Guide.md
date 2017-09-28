@@ -129,7 +129,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * Ghost tour in fells
 * [Chesapeake Shakespeare Co](http://www.chesapeakeshakespeare.com/)
 * Smaller local theater companies: The Annex, Single Carrot Theater, Psychic Readings, Black Cherry Puppet Theater
-* Historic movie theaters: the Senator, the Charles, the Parkway
+* Historic movie theaters: the Senator, the Charles, the Parkway _the parkway is screening the classic 1995 movie Hackers Wed Oct 11 at 9 PM [link](http://mdfilmfest.com/film/gunkys-basement-hackers/)_
 * Enoch Pratt Library Main Branch
 * Atomic Bookstore - Excellent book and comics store. John Waters receives fan mail here. In Hampden.
 * Great Blacks in Wax - A pretty weird experience, from what I've heard.
