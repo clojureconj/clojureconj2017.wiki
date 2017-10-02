@@ -9,7 +9,7 @@ This wiki page is for suggestions for Clojure/conj 2017 Board Game Night.
 * **Description:** 
 * **Interest:** 
 
-### [51st State](https://boardgamegeek.com/boardgame/73369/51st-state)
+### [51st State](https://boardgamegeek.com/boardgame/192458/51st-state-master-set)
 
 * **Hosted by:** Stuart Halloway
 * **Description:** players control one of the four powers (mutants, traders, New Yorkers and Appalachians) and try to build their very own new country on the remains of the U.S.
