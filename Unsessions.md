@@ -50,5 +50,5 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 ### Datomic and Data Driven UI
 
 * **Hosted by:** Dustin Getz
-* **Description:** I'd like to 
+* **Description:** Datomic makes data driven UI possible. To make an application data driven, first we need to understand the type of accidental complexity our code exhibits. We’ll ask this question of the relational model, graph model (neo4j), and eavt model (datomic) as well as CQRS, and see how choice of database dictates the code we have to write. Datomic solves much of this complexity and lets us climb the ladder of abstraction a few rungs higher, and this talk explores where we might end up. This is the goal of http://hyperfiddle.net/
 * **Interest:** 
