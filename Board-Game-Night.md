@@ -31,9 +31,9 @@ This wiki page is for suggestions for Clojure/conj 2017 Board Game Night.
 * **Description:** Players control one of four corporations collaborating to transform Mars from a red desert to a lush rainforest world - and competing aggressively to be the planet's first economic hegemon. Light resource management, card drafting, and board development. Easily fits a 90-120 min. play time.
 * **Interest:** 
 
-### Gravwell
+### [Gravwell: Escape from the 9th Dimension](https://boardgamegeek.com/boardgame/142992/gravwell-escape-9th-dimension)
 
 * **Hosted by:** Stuart Sierra
 * **Player Count:** to 4
-* **Description:** Space-themed racing game with card-drafting. Simple rules, but hidden actions can interact in  unpredictable ways. 30-45 minutes.
+* **Description:** Space-themed racing game with card drafting. Simple rules, but hidden actions can interact in  unpredictable ways. 30-45 minutes.
 * **Interest:**
