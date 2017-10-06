@@ -44,3 +44,10 @@ This wiki page is for suggestions for Clojure/conj 2017 Board Game Night.
 * **Player Count:** 2 to 5
 * **Description:** The Old Ones have taken over the world. Players are secretly split between Loyalists and Restorationists and compete to save (or destroy) the Old Ones. The twist is, you never know who is playing on which side, and the ultimate scoring of the game depends on how well everyone else on your side did. Deckbuilding mechanic, great art, 90 min. play time.
 * **Interest:** 
+
+### [Nations](https://boardgamegeek.com/boardgame/126042/nations)
+
+* **Hosted by:** Ryan De La Torre
+* **Player Count:** to 4
+* **Description:** Civilization-building game with lots of resource management and lots of indirect interaction. Randomized card purchase pool and randomized event cards make it more tactical than strategic. 30-45 minutes per player.
+* **Interest:** 
