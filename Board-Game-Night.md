@@ -37,3 +37,10 @@ This wiki page is for suggestions for Clojure/conj 2017 Board Game Night.
 * **Player Count:** to 4
 * **Description:** Space-themed racing game with card drafting. Simple rules, but hidden actions can interact in  unpredictable ways. 30-45 minutes.
 * **Interest:**
+
+### [A Study in Emerald](https://boardgamegeek.com/boardgame/141517/study-emerald)
+
+* **Hosted by:** Marshall Thompson
+* **Player Count:** 2 to 5
+* **Description:** The Old Ones have taken over the world. Players are secretly split between Loyalists and Restorationists and compete to save (or destroy) the Old Ones. The twist is, you never know who is playing on which side, and the ultimate scoring of the game depends on how well everyone else on your side did. Deckbuilding mechanic, great art, 90 min. play time.
+* **Interest:** 
