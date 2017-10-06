@@ -37,6 +37,8 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * [Lumbini Restaurant](http://lumbinirestaurant.com/) Indian
 * [Nam Kang - Korean, open super duper late](https://www.yelp.com/biz/nam-kang-baltimore)
 * [Mi Comalito - Casual El Salvadoran](https://www.yelp.com/biz/mi-comalito-baltimore)
+* [Gunther & Co](http://eatatgunther.com/)
+* [Woodberry Kitchen](https://www.woodberrykitchen.com)
 
 #### Vegan & Vegetarian
 * Red Emma’s - communist bookstore + coffeeshop. Vegan + vegetarian options abound.
@@ -60,7 +62,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * Attmans - excellent deli downtown.
 
 #### Drinks
-* [Pratt Street Ale House](http://www.prattstreetalehouse.com/)
+* [Pratt Street Ale House](http://www.prattstreetalehouse.com/) - brewpub very near the conference hotel
 * Bertha’s
 * [WC Harlan](https://www.facebook.com/wcharlan/) - Cocktail Bar with a focus on atmosphere and classic drinks.
 * [Rye](http://ryebaltimore.com/) - Fantastic cocktail bar right by the wharf in Fell's Point.
@@ -71,9 +73,12 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * [Bookmakers](http://bookmakersbaltimore.com/) - Cocktail Bar in Federal Hill. Massive whiskey selection.
 * [Alewife](http://www.alewifebmore.com/)
 * [Sugarvale](http://sugarvalebmore.com/)
-* Brewer’s Art
+* [Brewer’s Art](http://www.thebrewersart.com/)
 * Brewer’s Cask
 * [De Kleine Duivel](https://twitter.com/dekleineduivel?lang=en) - Authentic Belgian Beer Hall
+* [Wet City](http://wetcitybrewing.com/) - Local craft brewery
+* [Max's Taphouse](http://www.maxs.com/) - Beer bar with >50 Taps
+* [Of Love & Regret](http://www.ofloveandregret.com/) - Pub with excellent by-the-glass wine selection
 
 #### Unique Places
 * [Fell’s Point](http://www.fellspointmainstreet.org/) - neighborhood on the water, full of local bars + shops. East of the inner harbor.
