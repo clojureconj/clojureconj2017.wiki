@@ -49,5 +49,5 @@ This wiki page is for suggestions for Clojure/conj 2017 Board Game Night.
 
 * **Hosted by:** Ryan De La Torre
 * **Player Count:** to 4
-* **Description:** Civilization-building game with lots of resource management and lots of indirect interaction. Randomized card purchase pool and randomized event cards make it more tactical than strategic. 30-45 minutes per player.
+* **Description:** Civilization-building game with lots of resource management and lots of indirect interaction. Randomized card purchase pool and randomized event cards give it lots of variety and make it more tactical than strategic. 30-45 minutes per player.
 * **Interest:** 
