@@ -19,13 +19,13 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * **Hosted by:** Zach Tellman
 * **Description:** A free-form discussion of the ideas covered in the recent talk *[On Abstraction](https://www.youtube.com/watch?v=x9pxbnFC4aQ)*, or any other topics in *[Elements of Clojure](http://elementsofclojure.com/)*.  
-* **Interest:** Devin Walters, Shaun Lebron, Chris McFarlen, Aaron Brooks, Jim Duey, Bret Young, Shaun Mahood, Matthew Maravillas, Larry Staton Jr., Paul Bostrom, Angus Fletcher, Renzo Borgatti, Egg Syntax, Amar Mehta, Tiago Luchini, Alan Thompson
+* **Interest:** Devin Walters, Shaun Lebron, Chris McFarlen, Aaron Brooks, Jim Duey, Bret Young, Shaun Mahood, Matthew Maravillas, Larry Staton Jr., Paul Bostrom, Angus Fletcher, Renzo Borgatti, Egg Syntax, Amar Mehta, Tiago Luchini, Alan Thompson, Bryan Bates
 
 ### Introducing Toccata
 
 * **Hosted by:** Jim Duey
 * **Description:** An introduction to Toccata, a Clojure-inspired language that compiles to C. *[(github repo)](https://github.com/Toccata-Lang/toccata)*. 
-* **Interest:** Zach Tellman, Bret Young, Larry Staton Jr., Angus Fletcher, Renzo Borgatti, Nicola Mometto, Amar Mehta, Alan Thompson
+* **Interest:** Zach Tellman, Bret Young, Larry Staton Jr., Angus Fletcher, Renzo Borgatti, Nicola Mometto, Amar Mehta, Alan Thompson, Bryan Bates
 
 
 ### Open Space: Clojure at work
@@ -45,10 +45,10 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * **Hosted by:** Michael Lindon
 * **Description:** Before R, XLisp-Stat was in the running to become the lingua-france of computational statistics. I personlly know many who really preferred Xlisp-stat, but reluctantly switched to R as the R community grew. What can be learned from the history of Xlisp-stat? See ["On abandoning xlisp-stat"](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjbnOW0vMPWAhUFJCYKHW7dA6EQFggoMAA&url=https%3A%2F%2Fwww.jstatsoft.org%2Farticle%2Fview%2Fv013i07%2Fv13i07.pdf&usg=AFQjCNHGNyw4fdaH_k2YIn-EJ8uGXCWAng), also
 [lisp-stat to java to R](https://www.jstatsoft.org/index.php/jss/article/view/v013i04/v13i04.pdf) and [Back to the Future: Lisp as a base for statistical computing](https://www.stat.auckland.ac.nz/~ihaka/downloads/Compstat-2008.pdf). There is certainly interest in doing statistical (or ML) computations in lisp, so how do we make that happen and how can we avoid making the same mistakes with Clojure? This unsession should be a discussion of the state of Statistics/Machine-Learning/Data-Science within Clojure. What should be done in order for the statistics ∩ clojure community to grow, and what features do we miss from other languages? This unsession is hopefully a chance for those using clojure for statistics, machine learning, data science and analytics to network, discuss collaborations and coordinate efforts.
-* **Interest:** Carin Meier, Bill Piel, Bret Young
+* **Interest:** Carin Meier, Bill Piel, Bret Young, Bryan Bates
 
 ### Datomic and Data Driven UI
 
 * **Hosted by:** Dustin Getz
 * **Description:** Datomic makes data driven UI possible. To make an application data driven, first we need to understand the type of accidental complexity our code exhibits. We’ll ask this question of the relational model, graph model (neo4j), and eavt model (datomic) as well as CQRS, and see how choice of database dictates the code we have to write. Datomic solves much of this complexity and lets us climb the ladder of abstraction a few rungs higher, and this talk explores where we might end up. This is the goal of http://hyperfiddle.net/
-* **Interest:** Bret Young
+* **Interest:** Bret Young, Bryan Bates
