@@ -6,10 +6,10 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * [Cross Street Market](http://www.southbaltimore.com/shop/crossmkt.html) - Classic Bmore market
 * [Lexington Market](http://lexingtonmarket.com/) - Classic Bmore market; get the crab cakes from Faidley's
 * [Clavel](http://www.barclavel.com/) - Tacos, tapas, fancy drinks. Off the beaten path. Get the queso, it comes in a tiny cast iron pan and the crispy cheese at the end is amazing.
-* [One Eyed Mikes](http://www.oneeyedmikes.com/)
+* [One Eyed Mikes](http://www.oneeyedmikes.com/) - Grand Marnier bar with the largest selection in the world.
 * [Brewer’s Art](http://www.thebrewersart.com/#!/page_home) - brewpub in Mt Vernon. Excellent fries.
 * [Owl Bar](http://www.theowlbar.com/) - food + drinks in an iconic bar at the Belvedere, a historic Beaux Arts style building in Mt Vernon
-* [Colette](http://www.colettebaltimore.com/)
+* [Colette](http://www.colettebaltimore.com/) - Now rebranded as Bottega, same location but featuring an Italian menu.
 * [Fogo de Chao](https://fogodechao.com/location/baltimore)
 
 #### Food Trucks
@@ -54,6 +54,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * Patro’s
 * Brick Oven Pizza - by the slice, cooked in a brick oven.
 * Joe Squared - Good fancy pizza, also does good salads and risotto.
+* Blazed Pizza - Downtown pizza jawn, makes pizzas to order.
 
 #### Kosher
 * Attmans - excellent deli downtown.
