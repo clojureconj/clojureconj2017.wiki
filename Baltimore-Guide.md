@@ -39,6 +39,7 @@ Help your fellow attendees find awesome ways to eat, drink and be merry while vi
 * [Mi Comalito - Casual El Salvadoran](https://www.yelp.com/biz/mi-comalito-baltimore)
 * [Gunther & Co](http://eatatgunther.com/)
 * [Woodberry Kitchen](https://www.woodberrykitchen.com)
+* [Wit & Wisdom](http://www.witandwisdombaltimore.com/)
 
 #### Vegan & Vegetarian
 * Red Emma’s - communist bookstore + coffeeshop. Vegan + vegetarian options abound.
