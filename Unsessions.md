@@ -69,7 +69,9 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 ### An Abstraction for API driven Simulation Tests
 
 * **Hosted by:** Srihari Sriraman
-* **Description:** Simulation tests are great, but they can be difficult to maintain, or tweak. I believe we have built a solid, and descriptive abstraction around API flows, to specify what to test, what API flows we care about testing, and how to report the results. In the talk, I'll quickly go over the abstraction, a couple of novel ideas underneath, and why maintainability matters.
+* **Description:** Simulation tests are great, but they can be difficult to maintain, or tweak. Targeting the scenarios towards important aspects of the system can be incredibly tasking, especially if we're unsure what the important parts of the system are.
+
+I believe we have built a solid, and descriptive abstraction around API flows, to specify what to test, what API flows we care about testing, and how to report the results. I'll quickly go over the abstraction, and share a couple of novel ideas underneath as starters to a discussion around how we can write simulation tests better.
 * **Interest:** 
 
 <a name="deps"/>
