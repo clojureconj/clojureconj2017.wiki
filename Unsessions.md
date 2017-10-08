@@ -8,13 +8,6 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 ## Proposals
 
-
-### Unsession Topic
-
-* **Hosted by:** 
-* **Description:** 
-* **Interest:** 
-
 ### Elements of Abstraction
 
 * **Hosted by:** Zach Tellman
@@ -52,3 +45,9 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * **Hosted by:** Dustin Getz
 * **Description:** To make an application data driven, first we need to understand the type of accidental complexity we find in our apps, and how our data layer choices influence it. Datomic solves many common accidental complexities and lets us climb the ladder of abstraction a few rungs higher. http://hyperfiddle.net is a Datomic experiment. We’re all going to be tired by the end of the day, so I will use fun demos to drive a conversation about what it is about Datomic that makes this possible and why it wasn’t possible before.
 * **Interest:** Bret Young, Bryan Bates
+
+### An Abstraction for API driven Simulation Tests
+
+* **Hosted by:** Srihari Sriraman
+* **Description:** Simulation tests are great, but they can be difficult to maintain, or tweak. I believe we have built a solid, and descriptive abstraction around API flows, to specify what to test, what API flows we care about testing, and how to report the results. In the talk, I'll quickly go over the abstraction, a couple of novel ideas underneath, and why maintainability matters.
+* **Interest:** 
