@@ -4,35 +4,53 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * Where: Baltimore Hilton
 * Equipment: Projectors and screens will be available 
 
+| Time | room 1 | room 2 | room 3 |
+|--:|:--:|:--:|:--:|:--:|
+|7:30 pm| [Introducing Toccata](#toccata) | [Datomic and Data Driven UI](#datomic-ui) | [Open Space: Clojure at work](#work) |
+|8:30 pm| [Elements of Abstraction](#elements) | [Statistics, Machine Learning and all things Data Science](#stats) |  OPEN |
+|9:30 pm| [Clojure Puzzlers](#puzzlers) | [An Abstraction for API driven Simulation Tests](#simulation) | OPEN  |
 ---
+
+
+
+
+
+
+
+
+
 
 ## Proposals
 
+<a name="elements"/>
 ### Elements of Abstraction
 
 * **Hosted by:** Zach Tellman
 * **Description:** A free-form discussion of the ideas covered in the recent talk *[On Abstraction](https://www.youtube.com/watch?v=x9pxbnFC4aQ)*, or any other topics in *[Elements of Clojure](http://elementsofclojure.com/)*.  
 * **Interest:** Devin Walters, Shaun Lebron, Chris McFarlen, Aaron Brooks, Jim Duey, Bret Young, Shaun Mahood, Matthew Maravillas, Larry Staton Jr., Paul Bostrom, Angus Fletcher, Renzo Borgatti, Egg Syntax, Amar Mehta, Tiago Luchini, Alan Thompson, Bryan Bates
 
+<a name="toccata"/>
 ### Introducing Toccata
 
 * **Hosted by:** Jim Duey
 * **Description:** An introduction to Toccata, a Clojure-inspired language that compiles to C. *[(github repo)](https://github.com/Toccata-Lang/toccata)*. 
 * **Interest:** Zach Tellman, Bret Young, Larry Staton Jr., Angus Fletcher, Renzo Borgatti, Nicola Mometto, Amar Mehta, Alan Thompson, Bryan Bates
 
-
+<a name="work"/>
 ### Open Space: Clojure at work
 
 * **Hosted by:** Eric Normand
 * **Description:** Join us to answer the question: *How can we get Clojure projects approved at work?*
 * **Interest:** Burin Choomnuan, Tiago Luchini, Jeff Terrell
 
+<a name="puzzlers"/>
 ### Clojure Puzzlers
 
 * **Hosted by:** Renzo Borgatti
 * **Description:** I'd like to show you my expanding collection of surprising Clojure snippets. They range from unbelievable to jaw-dropping and always offer a chance to learn something new. They come in part from writing a [book](https://www.manning.com/books/clojure-standard-library) on the standard library and daily job. It's going to be fun and even if you are a seasoned veteran, I promise you'll be disturbed.
 * **Interest:** Nicola Mometto, Egg Syntax, Amar Mehta, Alan Thompson, Matthew Maravillas
 
+<a name="stats"/>
 ### Statistics, Machine Learning and all things Data Science
 
 * **Hosted by:** Michael Lindon
@@ -40,12 +58,14 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 [lisp-stat to java to R](https://www.jstatsoft.org/index.php/jss/article/view/v013i04/v13i04.pdf) and [Back to the Future: Lisp as a base for statistical computing](https://www.stat.auckland.ac.nz/~ihaka/downloads/Compstat-2008.pdf). There is certainly interest in doing statistical (or ML) computations in lisp, so how do we make that happen and how can we avoid making the same mistakes with Clojure? This unsession should be a discussion of the state of Statistics/Machine-Learning/Data-Science within Clojure. What should be done in order for the statistics ∩ clojure community to grow, and what features do we miss from other languages? This unsession is hopefully a chance for those using clojure for statistics, machine learning, data science and analytics to network, discuss collaborations and coordinate efforts.
 * **Interest:** Carin Meier, Bill Piel, Bret Young, Bryan Bates
 
+<a name="datomic-ui"/>
 ### Datomic and Data Driven UI
 
 * **Hosted by:** Dustin Getz
 * **Description:** To make an application data driven, first we need to understand the type of accidental complexity we find in our apps, and how our data layer choices influence it. Datomic solves many common accidental complexities and lets us climb the ladder of abstraction a few rungs higher. http://hyperfiddle.net is a Datomic experiment. We’re all going to be tired by the end of the day, so I will use fun demos to drive a conversation about what it is about Datomic that makes this possible and why it wasn’t possible before.
 * **Interest:** Bret Young, Bryan Bates
 
+<a name="simulation"/>
 ### An Abstraction for API driven Simulation Tests
 
 * **Hosted by:** Srihari Sriraman
