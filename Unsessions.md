@@ -27,7 +27,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * **Hosted by:** Zach Tellman
 * **Description:** A free-form discussion of the ideas covered in the recent talk *[On Abstraction](https://www.youtube.com/watch?v=x9pxbnFC4aQ)*, or any other topics in *[Elements of Clojure](http://elementsofclojure.com/)*.  
-* **Interest:** Devin Walters, Shaun Lebron, Chris McFarlen, Aaron Brooks, Jim Duey, Bret Young, Shaun Mahood, Matthew Maravillas, Larry Staton Jr., Paul Bostrom, Angus Fletcher, Renzo Borgatti, Egg Syntax, Amar Mehta, Tiago Luchini, Alan Thompson, Bryan Bates
+* **Interest:** Devin Walters, Shaun Lebron, Chris McFarlen, Aaron Brooks, Jim Duey, Bret Young, Shaun Mahood, Matthew Maravillas, Larry Staton Jr., Paul Bostrom, Angus Fletcher, Renzo Borgatti, Egg Syntax, Amar Mehta, Tiago Luchini, Alan Thompson, Bryan Bates, Rafael Ferreira
 
 <a name="toccata"/>
 ### Introducing Toccata
@@ -63,7 +63,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * **Hosted by:** Dustin Getz
 * **Description:** To make an application data driven, first we need to understand the type of accidental complexity we find in our apps, and how our data layer choices influence it. Datomic solves many common accidental complexities and lets us climb the ladder of abstraction a few rungs higher. http://hyperfiddle.net is a Datomic experiment. We’re all going to be tired by the end of the day, so I will use fun demos to drive a conversation about what it is about Datomic that makes this possible and why it wasn’t possible before.
-* **Interest:** Bret Young, Bryan Bates
+* **Interest:** Bret Young, Bryan Bates, Rafael Ferreira
 
 <a name="simulation"/>
 ### An Abstraction for API driven Simulation Tests
