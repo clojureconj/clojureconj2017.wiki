@@ -6,9 +6,9 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 | Time | room 1 | room 2 | room 3 |
 |--:|:--:|:--:|:--:|
-|7:30 pm| [Introducing Toccata](#toccata) | [Datomic and Data Driven UI](#datomic-ui) | [Open Space: Clojure at work](#work) |
+|7:30 pm| [Deps and CLI](#deps) | [Datomic and Data Driven UI](#datomic-ui) | [Open Space: Clojure at work](#work) |
 |8:30 pm| [Elements of Abstraction](#elements) | [Statistics, Machine Learning and all things Data Science](#stats) |  OPEN |
-|9:30 pm| [Clojure Puzzlers](#puzzlers) | [An Abstraction for API driven Simulation Tests](#simulation) | OPEN  |
+|9:30 pm| [Clojure Puzzlers](#puzzlers) | [An Abstraction for API driven Simulation Tests](#simulation) | [Introducing Toccata](#toccata)  |
 ---
 
 
@@ -70,4 +70,11 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * **Hosted by:** Srihari Sriraman
 * **Description:** Simulation tests are great, but they can be difficult to maintain, or tweak. I believe we have built a solid, and descriptive abstraction around API flows, to specify what to test, what API flows we care about testing, and how to report the results. In the talk, I'll quickly go over the abstraction, a couple of novel ideas underneath, and why maintainability matters.
+* **Interest:** 
+
+<a name="deps"/>
+### Deps and CLI
+
+* **Hosted by:** Alex Miller
+* **Description:** An overview and update on the new tools.deps.alpha library (a library for building classpaths) and CLI scripts for Clojure. Also see: [Deps and CLI Guide](https://clojure.org/guides/deps_and_cli).
 * **Interest:** 
