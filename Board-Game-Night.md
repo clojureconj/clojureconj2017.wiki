@@ -51,3 +51,10 @@ This wiki page is for suggestions for Clojure/conj 2017 Board Game Night.
 * **Player Count:** to 4
 * **Description:** Civilization-building game with lots of resource management and lots of indirect interaction. Randomized card purchase pool and randomized event cards give it plenty of variety and make it more tactical than strategic. 30-45 minutes per player.
 * **Interest:** 
+
+### [Gallerist](https://boardgamegeek.com/boardgame/125153/gallerist)
+
+* **Hosted by:** Ravi Chandra Padmala
+* **Player Count:** 1 - 4
+* **Description:** Play an art gallery curator in this worker placement game. Heavyweight euro game that should take around 3 hours to play.
+* **Interest:** 
