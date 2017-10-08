@@ -5,7 +5,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * Equipment: Projectors and screens will be available 
 
 | Time | room 1 | room 2 | room 3 |
-|--:|:--:|:--:|:--:|:--:|
+|--:|:--:|:--:|:--:|
 |7:30 pm| [Introducing Toccata](#toccata) | [Datomic and Data Driven UI](#datomic-ui) | [Open Space: Clojure at work](#work) |
 |8:30 pm| [Elements of Abstraction](#elements) | [Statistics, Machine Learning and all things Data Science](#stats) |  OPEN |
 |9:30 pm| [Clojure Puzzlers](#puzzlers) | [An Abstraction for API driven Simulation Tests](#simulation) | OPEN  |
