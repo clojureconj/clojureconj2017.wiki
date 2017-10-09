@@ -22,7 +22,7 @@ This wiki page is for suggestions for Clojure/conj 2017 Board Game Night.
 * **Hosted by:** Rich Hickey
 * **Player Count:** to 4
 * **Description:** Combo-crazed train and tile-laying mashup, hot off the presses. Trains, goods, stocks, but not actually pick-up-and-deliver.
-* **Interest:** Dom Kiva-Meyer, Lily M. Goh, Jeff Terrell
+* **Interest:** Dom Kiva-Meyer, Lily M. Goh, Jeff Terrell, Evan Niessen-Derry
 
 ### [Terraforming Mars](https://boardgamegeek.com/boardgame/167791/terraforming-mars)
 
