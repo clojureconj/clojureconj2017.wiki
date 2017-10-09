@@ -77,4 +77,11 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * **Hosted by:** Alex Miller
 * **Description:** An overview and update on the new tools.deps.alpha library (a library for building classpaths) and CLI scripts for Clojure. Also see: [Deps and CLI Guide](https://clojure.org/guides/deps_and_cli).
-* **Interest:** 
+* **Interest:** Christophe Grand 
+
+<a name="unrepl">
+### unREPL:
+
+* **Hosted by:** Christophe Grand
+* **Description:** a quick presentation of unrepl and an open-discussion about rich repl interactions and associated tooling in general.
+* **Interest:**
