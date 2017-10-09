@@ -93,4 +93,4 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * **Hosted by:** Christophe Grand
 * **Description:** a quick presentation of unrepl and an open-discussion about rich repl interactions and associated tooling in general. See: [Unrepl](https://github.com/Unrepl/unrepl) and [Unravel](https://github.com/Unrepl/unravel)
-* **Interest:**
+* **Interest:** Larry Staton Jr.
