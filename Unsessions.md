@@ -23,6 +23,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 ## Proposals
 
 <a name="elements"/>
+
 ### Elements of Abstraction
 
 * **Hosted by:** Zach Tellman
@@ -30,6 +31,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * **Interest:** Devin Walters, Shaun Lebron, Chris McFarlen, Aaron Brooks, Jim Duey, Bret Young, Shaun Mahood, Matthew Maravillas, Larry Staton Jr., Paul Bostrom, Angus Fletcher, Renzo Borgatti, Egg Syntax, Amar Mehta, Tiago Luchini, Alan Thompson, Bryan Bates, Rafael Ferreira
 
 <a name="toccata"/>
+
 ### Introducing Toccata
 
 * **Hosted by:** Jim Duey
@@ -37,6 +39,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * **Interest:** Zach Tellman, Bret Young, Larry Staton Jr., Angus Fletcher, Renzo Borgatti, Nicola Mometto, Amar Mehta, Alan Thompson, Bryan Bates
 
 <a name="work"/>
+
 ### Open Space: Clojure at work
 
 * **Hosted by:** Eric Normand
@@ -44,6 +47,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * **Interest:** Burin Choomnuan, Tiago Luchini, Jeff Terrell
 
 <a name="puzzlers"/>
+
 ### Clojure Puzzlers
 
 * **Hosted by:** Renzo Borgatti
@@ -51,6 +55,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * **Interest:** Nicola Mometto, Egg Syntax, Amar Mehta, Alan Thompson, Matthew Maravillas
 
 <a name="stats"/>
+
 ### Statistics, Machine Learning and all things Data Science
 
 * **Hosted by:** Michael Lindon
@@ -59,6 +64,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * **Interest:** Carin Meier, Bill Piel, Bret Young, Bryan Bates
 
 <a name="datomic-ui"/>
+
 ### Datomic and Data Driven UI
 
 * **Hosted by:** Dustin Getz
@@ -66,6 +72,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * **Interest:** Bret Young, Bryan Bates, Rafael Ferreira
 
 <a name="simulation"/>
+
 ### An Abstraction for API driven Simulation Tests
 
 * **Hosted by:** Srihari Sriraman
@@ -73,6 +80,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * **Interest:** 
 
 <a name="deps"/>
+
 ### Deps and CLI
 
 * **Hosted by:** Alex Miller
@@ -80,6 +88,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * **Interest:** Christophe Grand 
 
 <a name="unrepl">
+
 ### unREPL:
 
 * **Hosted by:** Christophe Grand
