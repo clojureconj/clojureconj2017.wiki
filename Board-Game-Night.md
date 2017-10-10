@@ -36,7 +36,7 @@ This wiki page is for suggestions for Clojure/conj 2017 Board Game Night.
 * **Hosted by:** Stuart Sierra
 * **Player Count:** to 4
 * **Description:** Space-themed racing game with card drafting. Simple rules, but hidden actions can interact in  unpredictable ways. 30-45 minutes.
-* **Interest:** Nathan McCourtney
+* **Interest:** Nathan McCourtney, Dustin Getz
 
 ### [A Study in Emerald](https://boardgamegeek.com/boardgame/141517/study-emerald)
 
