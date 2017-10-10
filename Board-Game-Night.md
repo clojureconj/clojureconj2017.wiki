@@ -15,7 +15,7 @@ This wiki page is for suggestions for Clojure/conj 2017 Board Game Night.
 * **Hosted by:** Stuart Halloway
 * **Player Count:** to 4
 * **Description:** players control one of the four powers (mutants, traders, New Yorkers and Appalachians) and try to build their very own new country on the remains of the U.S.
-* **Interest:** Tiago Luchini, Michael Lindon, Srihari Sriraman
+* **Interest:** Tiago Luchini, Michael Lindon, Srihari Sriraman, Rod Senra
 
 ### [Whistle Stop](https://boardgamegeek.com/boardgame/221318/whistle-stop)
 
@@ -29,14 +29,14 @@ This wiki page is for suggestions for Clojure/conj 2017 Board Game Night.
 * **Hosted by:** Alex Warr
 * **Player Count:** to 4
 * **Description:** Players control one of four corporations collaborating to transform Mars from a red desert to a lush rainforest world - and competing aggressively to be the planet's first economic hegemon. Light resource management, card drafting, and board development. Easily fits a 90-120 min. play time.
-* **Interest:** Tiago Luchini, Dustin Getz, Ivan Willig, David Bernal, Daniel Crouch
+* **Interest:** Tiago Luchini, Dustin Getz, Ivan Willig, David Bernal, Daniel Crouch, Rod Senra
 
 ### [Gravwell: Escape from the 9th Dimension](https://boardgamegeek.com/boardgame/142992/gravwell-escape-9th-dimension)
 
 * **Hosted by:** Stuart Sierra
 * **Player Count:** to 4
 * **Description:** Space-themed racing game with card drafting. Simple rules, but hidden actions can interact in  unpredictable ways. 30-45 minutes.
-* **Interest:** Nathan McCourtney, Dustin Getz
+* **Interest:** Nathan McCourtney, Dustin Getz, Rod Senra
 
 ### [A Study in Emerald](https://boardgamegeek.com/boardgame/141517/study-emerald)
 
