@@ -1,7 +1,7 @@
 This wiki page is for suggestions for Clojure/conj 2017 Board Game Night. 
 
 * When: Wednesday, October 11, 7:30-10:30 pm
-* Where: Baltimore Hilton
+* Where: Baltimore Hilton, Key Ballrooms 9-12
 
 ### Game
 
