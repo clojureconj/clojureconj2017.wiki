@@ -15,7 +15,7 @@ This wiki page is for suggestions for Clojure/conj 2017 Board Game Night.
 * **Hosted by:** Stuart Halloway
 * **Player Count:** to 4
 * **Description:** players control one of the four powers (mutants, traders, New Yorkers and Appalachians) and try to build their very own new country on the remains of the U.S.
-* **Interest:** Tiago Luchini, Michael Lindon, Srihari Sriraman, Rod Senra, David Sison, John Hyaduck
+* **Interest:** Tiago Luchini, Michael Lindon, Srihari Sriraman, Rod Senra, David Sison
 
 ### [Whistle Stop](https://boardgamegeek.com/boardgame/221318/whistle-stop)
 
