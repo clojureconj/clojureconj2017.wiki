@@ -28,7 +28,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * **Hosted by:** Zach Tellman
 * **Description:** A free-form discussion of the ideas covered in the recent talk *[On Abstraction](https://www.youtube.com/watch?v=x9pxbnFC4aQ)*, or any other topics in *[Elements of Clojure](http://elementsofclojure.com/)*.  
-* **Interest:** Devin Walters, Shaun Lebron, Chris McFarlen, Aaron Brooks, Jim Duey, Bret Young, Shaun Mahood, Matthew Maravillas, Larry Staton Jr., Paul Bostrom, Angus Fletcher, Renzo Borgatti, Egg Syntax, Amar Mehta, Tiago Luchini, Alan Thompson, Bryan Bates, Rafael Ferreira, Colin Kahn, John Szakmeister, Juraj Martinka
+* **Interest:** Devin Walters, Shaun Lebron, Chris McFarlen, Aaron Brooks, Jim Duey, Bret Young, Shaun Mahood, Matthew Maravillas, Larry Staton Jr., Paul Bostrom, Angus Fletcher, Renzo Borgatti, Egg Syntax, Amar Mehta, Tiago Luchini, Alan Thompson, Bryan Bates, Rafael Ferreira, Colin Kahn, John Szakmeister, Juraj Martinka, Mike Miller
 
 <a name="toccata"/>
 
@@ -36,7 +36,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 
 * **Hosted by:** Jim Duey
 * **Description:** An introduction to Toccata, a Clojure-inspired language that compiles to C. *[(github repo)](https://github.com/Toccata-Lang/toccata)*. 
-* **Interest:** Zach Tellman, Bret Young, Larry Staton Jr., Angus Fletcher, Renzo Borgatti, Nicola Mometto, Amar Mehta, Alan Thompson, Bryan Bates, John Szakmeister
+* **Interest:** Zach Tellman, Bret Young, Larry Staton Jr., Angus Fletcher, Renzo Borgatti, Nicola Mometto, Amar Mehta, Alan Thompson, Bryan Bates, John Szakmeister, Mike Miller
 
 <a name="work"/>
 
