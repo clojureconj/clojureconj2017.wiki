@@ -4,7 +4,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 * Where: Baltimore Hilton
 * Equipment: Projectors and screens will be available 
 
-| Time | room 1 | room 2 | room 3 |
+| Time | Holiday 4 & 5 | Holiday 6 | Blake |
 |--:|:--:|:--:|:--:|
 |7:30 pm| [Deps and CLI](#deps) | [Datomic and Data Driven UI](#datomic-ui) | [Open Space: Clojure at work](#work) |
 |8:30 pm| [Elements of Abstraction](#elements) | [Statistics, Machine Learning and all things Data Science](#stats) |  [Unrepl](#unrepl) |
