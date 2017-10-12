@@ -51,7 +51,7 @@ This wiki page is for suggestions for Clojure/conj 2017 "Unsessions". Unsessions
 ### Clojure Puzzlers
 
 * **Hosted by:** Renzo Borgatti
-* **Description:** I'd like to show you my expanding collection of surprising Clojure snippets. They range from unbelievable to jaw-dropping and always offer a chance to learn something new. They come in part from writing a [book](https://www.manning.com/books/clojure-standard-library) on the standard library and daily job. It's going to be fun and even if you are a seasoned veteran, I promise you'll be disturbed.
+* **Description:** I'd like to show you my expanding collection of surprising Clojure snippets. They range from unbelievable to jaw-dropping and always offer a chance to learn something new. They come in part from writing a [book](https://www.manning.com/books/clojure-standard-library) on the standard library and daily job. It's going to be fun and even if you are a seasoned veteran, I promise you'll be disturbed. I'm going to present 8 Clojure puzzles: guess the right answer and win a t-shirt!
 * **Interest:** Nicola Mometto, Egg Syntax, Amar Mehta, Alan Thompson, Matthew Maravillas, Colin Kahn, John Szakmeister, Juraj Martinka
 
 <a name="stats"/>
